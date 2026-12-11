@@ -24,7 +24,7 @@ cask "vineyard" do
   #
   # (brew style flags the release-asset URL as "use tarballs" — that rule is
   # for source distributions; a binary app ships as a release asset.)
-  sha256 "7d3ef5b45c2de4f909c4b80f7f04d1dba626106794d7efb3369f779c18e8f301"
+  sha256 "ef3a49ae6eeac9697430d5e95123c2518a6d837cd1d29df4d0099b9be85629b2"
   url "https://github.com/whatabeautifulmemory/vineyard-website/releases/download/v0.5.11/Vineyard-mac-arm64.zip"
   name "Vineyard"
   desc "Open investigation workbench for CTI & OSINT"
