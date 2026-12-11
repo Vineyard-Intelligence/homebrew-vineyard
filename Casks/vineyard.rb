@@ -1,5 +1,5 @@
 cask "vineyard" do
-  version "0.5.9"
+  version "0.5.10"
 
   # VERSION, TAGGED URL AND CHECKSUM, all three, and release.sh writes all three.
   #
@@ -24,8 +24,8 @@ cask "vineyard" do
   #
   # (brew style flags the release-asset URL as "use tarballs" — that rule is
   # for source distributions; a binary app ships as a release asset.)
-  sha256 "55b90d2a9bbb8063b4844cee5eed48ec2865c19a2e76dbff87af3c0a06e5c204"
-  url "https://github.com/whatabeautifulmemory/vineyard-website/releases/download/v0.5.9/Vineyard-mac-arm64.zip"
+  sha256 "74a7d2c1c087e804c378f7db1243ab5c7168288f994250051ae0956a03b2224f"
+  url "https://github.com/whatabeautifulmemory/vineyard-website/releases/download/v0.5.10/Vineyard-mac-arm64.zip"
   name "Vineyard"
   desc "Open investigation workbench for CTI & OSINT"
   homepage "https://vineyard.run/"
